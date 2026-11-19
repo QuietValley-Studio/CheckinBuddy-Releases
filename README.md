@@ -1,10 +1,10 @@
 # CheckinBuddy 云端代签 · 雲端代簽 · Cloud Auto Check-in for AI Platforms
 
-**CheckinBuddy** is a Windows desktop assistant that automatically performs daily check-ins on **9 AI platforms** — **Doubao (豆包)**, **Trae**, **WorkBuddy / CodeBuddy**, **Qoder**, **MiniMax**, **ZCode**, **WPS Lingxi (WPS 灵犀)**, **DuMate (百度搭子)** and **Jimeng (即梦)** — from the cloud. Your PC can be powered off; daily check-in results are pushed to WeChat. Portable build, no installation required.
+**CheckinBuddy** is a Windows desktop assistant that automatically performs daily check-ins on **multiple AI platforms** — **Doubao (豆包)**, **Trae**, **WorkBuddy / CodeBuddy**, **Qoder**, **MiniMax**, **ZCode**, **WPS Lingxi (WPS 灵犀)**, **DuMate (百度搭子)** and **Jimeng (即梦)** — from the cloud. Your PC can be powered off; daily check-in results are pushed to WeChat. Portable build, no installation required.
 
-**CheckinBuddy 云端代签** 是一款 Windows 桌面自动签到助手：每天自动帮你在 **9 家 AI 平台**签到领积分／额度——**豆包、Trae、WorkBuddy（CodeBuddy）、Qoder、MiniMax、ZCode、WPS 灵犀、百度搭子、即梦**。签到在云端完成，**电脑关机也不影响**，每天结果自动推送到微信。免安装绿色版，注册即赠 7 天试用。
+**CheckinBuddy 云端代签** 是一款 Windows 桌面自动签到助手：每天自动帮你在 **多家 AI 平台**签到领积分／额度——**豆包、Trae、WorkBuddy（CodeBuddy）、Qoder、MiniMax、ZCode、WPS 灵犀、百度搭子、即梦**。签到在云端完成，**电脑关机也不影响**，每天结果自动推送到微信。免安装绿色版，注册即赠 7 天试用。
 
-**CheckinBuddy 雲端代簽** 是一款 Windows 桌面自動簽到助手：每天自動幫你在 **9 家 AI 平台**簽到領積分／額度——**豆包、Trae、WorkBuddy（CodeBuddy）、Qoder、MiniMax、ZCode、WPS 靈犀、百度搭子、即夢**。簽到在雲端完成，**電腦關機也不影響**，每天結果自動推送到微信。免安裝綠色版，註冊即贈 7 天試用。
+**CheckinBuddy 雲端代簽** 是一款 Windows 桌面自動簽到助手：每天自動幫你在 **多家 AI 平台**簽到領積分／額度——**豆包、Trae、WorkBuddy（CodeBuddy）、Qoder、MiniMax、ZCode、WPS 靈犀、百度搭子、即夢**。簽到在雲端完成，**電腦關機也不影響**，每天結果自動推送到微信。免安裝綠色版，註冊即贈 7 天試用。
 
 ---
 
