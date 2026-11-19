@@ -1,10 +1,10 @@
 # CheckinBuddy 云端代签 · 雲端代簽 · Cloud Auto Check-in for AI Platforms
 
-**CheckinBuddy** is a Windows desktop assistant that automatically performs daily check-ins on **9 AI platforms** — **Doubao (豆包)**, **Coze (扣子)**, **Tongyi Lingma (通义灵码)**, **CodeBuddy**, **WPS Lingxi (WPS 灵犀)**, **DuMate (百度搭子)**, **Jimeng (即梦)**, **Qoder** and **WorkBuddy** — from the cloud. Your PC can be powered off; daily check-in results are pushed to WeChat. Portable build, no installation required.
+**CheckinBuddy** is a Windows desktop assistant that automatically performs daily check-ins on **9 AI platforms** — **Doubao (豆包)**, **Trae**, **WorkBuddy / CodeBuddy**, **Qoder**, **MiniMax**, **ZCode**, **WPS Lingxi (WPS 灵犀)**, **DuMate (百度搭子)** and **Jimeng (即梦)** — from the cloud. Your PC can be powered off; daily check-in results are pushed to WeChat. Portable build, no installation required.
 
-**CheckinBuddy 云端代签** 是一款 Windows 桌面自动签到助手：每天自动帮你在 **9 家 AI 平台**签到领积分／额度——**豆包、扣子、通义灵码、CodeBuddy、WPS 灵犀、百度搭子、即梦、Qoder、WorkBuddy**。签到在云端完成，**电脑关机也不影响**，每天结果自动推送到微信。免安装绿色版，注册即赠 7 天试用。
+**CheckinBuddy 云端代签** 是一款 Windows 桌面自动签到助手：每天自动帮你在 **9 家 AI 平台**签到领积分／额度——**豆包、Trae、WorkBuddy（CodeBuddy）、Qoder、MiniMax、ZCode、WPS 灵犀、百度搭子、即梦**。签到在云端完成，**电脑关机也不影响**，每天结果自动推送到微信。免安装绿色版，注册即赠 7 天试用。
 
-**CheckinBuddy 雲端代簽** 是一款 Windows 桌面自動簽到助手：每天自動幫你在 **9 家 AI 平台**簽到領積分／額度——**豆包、扣子、通義靈碼、CodeBuddy、WPS 靈犀、百度搭子、即夢、Qoder、WorkBuddy**。簽到在雲端完成，**電腦關機也不影響**，每天結果自動推送到微信。免安裝綠色版，註冊即贈 7 天試用。
+**CheckinBuddy 雲端代簽** 是一款 Windows 桌面自動簽到助手：每天自動幫你在 **9 家 AI 平台**簽到領積分／額度——**豆包、Trae、WorkBuddy（CodeBuddy）、Qoder、MiniMax、ZCode、WPS 靈犀、百度搭子、即夢**。簽到在雲端完成，**電腦關機也不影響**，每天結果自動推送到微信。免安裝綠色版，註冊即贈 7 天試用。
 
 ---
 
@@ -25,14 +25,14 @@
 | 平台 Platform | 说明 |
 |---|---|
 | 豆包 Doubao | 字节跳动 AI 助手，每日签到领额度 |
-| 扣子 Coze | 字节跳动 AI 开发平台，活动积分签到 |
-| 通义灵码 Tongyi Lingma | 阿里 AI 编程助手，每日签到 |
-| CodeBuddy | 腾讯 AI 编程助手（与 WorkBuddy 共用积分） |
+| Trae | 字节跳动 AI 编程 IDE，每日签到 credits |
+| WorkBuddy / CodeBuddy | 腾讯 AI 办公/编程助手，每日签到积分（两者共用） |
+| Qoder | 阿里 AI 编程平台，活动额度领取 |
+| MiniMax（海螺） | MiniMax AI 助手，每日签到领积分 |
+| ZCode | 智谱 Z.ai 编程助手，不定期活动额度领取 |
 | WPS 灵犀 Lingxi | WPS AI 助手，每日任务签到 |
 | 百度搭子 DuMate | 百度 AI 办公助手（双端签到） |
 | 即梦 Jimeng | 字节跳动 AI 创作平台，每日灵感值 |
-| Qoder | AI 编程平台，活动额度领取 |
-| WorkBuddy | 腾讯 AI 办公助手，每日签到积分 |
 
 ## 常见问题 FAQ
 
