@@ -2,16 +2,16 @@
 
 CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统一管理多家 AI 平台的多个 AI 账号：在客户端内置浏览器登录各平台网页版，登录状态加密上传云端，之后每天由云端自动签到，电脑关机也不影响，结果推送到微信。
 
-**当前版本：1.0.4**（Windows 10 / 11 x64，安装版）
+**当前版本：1.0.8**（Windows 10 / 11 x64，安装版）
 
 ## 下载 Download
 
 - **GitHub 最新版：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/latest
 - **官网：** https://quietvalley.website/checkinbuddy/
-- **1.0.4 安装包：** `CheckinBuddy-Setup-1.0.4.exe`
-- **SHA256：** `dfb37ed09f702624d3b2569321a9f68b9d8c65720ea604eee8fa5d92f227dc73`
+- **1.0.8 安装包：** `CheckinBuddy-Setup-1.0.8.exe`
+- **SHA256：** `e7d656f93235622e9d56e75f56f745ca3eb2e1f911c2da5e314b020cdb3551ae`
 
-下载后双击安装即可（默认安装到当前用户目录，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级。
+下载后双击安装即可（安装时可自行选择目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级。
 
 ## 功能 Features
 
