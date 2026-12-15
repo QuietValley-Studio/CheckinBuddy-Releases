@@ -2,7 +2,7 @@
 
 CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统一管理多家 AI 平台的多个 AI 账号：在客户端内置浏览器登录各平台网页版，登录状态加密上传云端，之后每天由云端自动签到，电脑关机也不影响，结果推送到微信。
 
-**当前版本：1.2.4**（Windows 10 / 11 x64，安装版）
+**当前版本：1.2.5**（Windows 10 / 11 x64，安装版）
 
 ---
 
@@ -15,13 +15,22 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
 
-**1.2.4 安装包：** `CheckinBuddy-Setup-1.2.4.exe`（20,799,542 字节）
+**1.2.5 安装包：** `CheckinBuddy-Setup-1.2.5.exe`（20,807,730 字节）
 
-**SHA256：** `624abc66ed5752dfae2d75e67b713a054e7bcb1c1eb037eed904bdd6af34429e`
+**SHA256：** `6a865e6248d5de39468ed7fb86952435ec84a048572100cfd2794a00cbf3ee83`
 
 下载后双击安装即可（安装时可自行选择目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级。
 
-> GitHub Releases 保留了 v0.6.x / 1.0.x / 1.1.0–1.1.2 等历史版本用于追溯；v1.1.3 起的更新内容见下方更新日志，最新版始终为本页面 / 官网下载页的 1.2.4。旧版本**不建议新用户安装**。
+> GitHub Releases 保留了 v0.6.x / 1.0.x / 1.1.0–1.1.2 等历史版本用于追溯；v1.1.3 起的更新内容见下方更新日志，最新版始终为本页面 / 官网下载页的 1.2.5。旧版本**不建议新用户安装**。
+
+---
+
+## 1.2.5 更新内容
+
+- **WorkBuddy 改为官方设备授权登录**（仍在客户端内嵌窗口内完成，不弹系统浏览器）：`/v2/plugin/auth/state?platform=CLI` 生成授权页 → 内嵌窗口登录 → 轮询下发 `accessToken + refreshToken`。
+- **WorkBuddy 引擎切换 v2 接口并自动续期**：签到走 `www.codebuddy.cn/v2/billing/meter/checkin-activity-status` / `daily-checkin`，401 用 `/v2/plugin/auth/token/refresh`（`X-Refresh-Token` + `X-Auth-Refresh-Source: plugin`）刷新并强制回写；旧网页 cookie 路径保留兜底。
+- **Trae OAuth 补设备绑定**：授权码换票后用 `refreshToken + DeviceProof` 调 v3 `ExchangeToken` 绑定本账号独立设备；请求补 `x-machine-id`、`x-uid`、`X-User-Region` 头（Trae 名额仍固定 1）。
+- 其余同 1.2.4。
 
 ---
 
