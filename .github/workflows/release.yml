@@ -12,6 +12,8 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Download and verify installer
         run: |
           set -euo pipefail
@@ -45,7 +47,13 @@ jobs:
             printf 'CheckinBuddy %s\n\nSHA256: `%s`\n' "$VERSION" "$(sha256sum "$ASSET" | awk '{print $1}')" > release-notes.tmp
             NOTES=release-notes.tmp
           fi
-          gh release create "$GITHUB_REF_NAME" "$ASSET" \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "CheckinBuddy ${GITHUB_REF_NAME}" \
-            --notes-file "$NOTES"
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+              --title "CheckinBuddy ${GITHUB_REF_NAME}" --notes-file "$NOTES"
+            gh release upload "$GITHUB_REF_NAME" "$ASSET" --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" "$ASSET" \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "CheckinBuddy ${GITHUB_REF_NAME}" \
+              --notes-file "$NOTES"
+          fi
