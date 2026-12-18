@@ -16,9 +16,9 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
 
-**1.0.1 安装包：** `CheckinBuddy-Setup-1.0.2.exe`（21,186,818 字节）
+**1.0.1 安装包：** `CheckinBuddy-Setup-1.0.3.exe`（21,187,697 字节）
 
-**SHA256：** `d04b90ddb399de4f5c613258d0fe275b6ba52d42d51e76f1d5983d18dd1be864`
+**SHA256：** `8a3cc911cac14278de9052f0704d7018242e866925b674a1ffba842e38e052a6`
 
 下载后双击安装即可（安装时可自行选择目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级。
 
@@ -66,6 +66,10 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - 部分平台可能认为自动签到不符合其用户规则，可能导致账号被限流、取消活动资格、冻结或封禁。请自行评估并承担相应风险。
 
 问题反馈：请在客户端内使用「问题反馈」提交（未登录可在登录页「遇到问题？点此问题反馈」提交）。
+
+## v1.0.3
+
+- 到期额度后缀橙色跳动 + `?` 明细提示；Trae 多绑设备限制提示；重复激活已用卡密改为权益未叠加警告。
 
 ## v1.0.2
 
