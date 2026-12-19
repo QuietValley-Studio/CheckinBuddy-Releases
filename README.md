@@ -1,4 +1,4 @@
-# CheckinBuddy 云端代签 · Cloud Auto Check-in for AI Platforms
+﻿# CheckinBuddy 云端代签 · Cloud Auto Check-in for AI Platforms
 
 CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统一管理多家 AI 平台的多个 AI 账号：在客户端内置浏览器登录各平台网页版，登录状态加密上传云端，之后每天由云端自动签到，电脑关机也不影响，结果推送到微信。
 
@@ -15,13 +15,13 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
 
-**1.0 安装包：** `CheckinBuddy-Setup-1.0.exe`（21,312,416 字节）
+**1.0 安装包：** `CheckinBuddy-Setup-1.0.exe`（21,171,253 字节）
 
-**SHA256：** `f712ad2ab0aac34d877edf92bea476078b36a9a3c5a463339ac68deb446a6177`
+**SHA256：** `93c3f76ffd10e7a43d155f8555c3c49990d402b10a9ed254c155466d446621ec`
 
 下载后双击安装即可（安装时可自行选择目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级。
 
-> **版本说明**：当前唯一发布版本为 **v1.0**（2026-12-19 复核修复后重新构建的定版安装包）。GitHub Releases 与官网下载页始终提供同一版本的安装包与同一 SHA256；**请勿下载任何非官方页面提供的旧安装包。** 2026-12-19 定版收尾已完成生产库清库（仅保留现有两个账号资料与权益，签到/推送/订单/反馈等历史数据已清空）与支付逻辑官方对齐。
+> **版本说明**：当前唯一发布版本为 **v1.0**（2026-12-19 复核修复 + ? tooltip 补丁后重新构建的定版安装包）。GitHub Releases 与官网下载页始终提供同一版本的安装包与同一 SHA256；**请勿下载任何非官方页面提供的旧安装包。** 2026-12-19 定版收尾已完成生产库清库（仅保留现有两个账号资料与权益，签到/推送/订单/反馈等历史数据已清空）与支付逻辑官方对齐。
 
 ---
 
