@@ -15,9 +15,9 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
 
-**1.0 安装包：** `CheckinBuddy-Setup-1.0.exe`（21,167,372 字节）
+**1.0 安装包：** `CheckinBuddy-Setup-1.0.exe`（21,312,416 字节）
 
-**SHA256：** `e401a192d63b86dbdf32314dc4b90354a51d2450ccd0edf3a261ee91ac316f27`
+**SHA256：** `f712ad2ab0aac34d877edf92bea476078b36a9a3c5a463339ac68deb446a6177`
 
 下载后双击安装即可（安装时可自行选择目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级。
 
@@ -29,6 +29,7 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 
 - **正式定版 1.0**：完整功能 + 全项目代码 Review 修复后的首发版；生产数据库为全新 schema v1。
 - **2026-12-19 复核修复**：修复生产备份/看门狗因目录缺失静默停摆、Qoder 续期被有效期门拦截、下载页旧安装包死链、Trae 首次登录读不到新 Cookie 导致账号名丢失、Qoder PAT 更新未校验账号归属；并修复适配器错误分类/熔断/重试、管理端分页与健壮性、客户端启动与更新校验、商详文案与部署文档一致性等一批问题。
+- **全量复核第二轮修复（2026-12-19）**：客户端 GitHub 更新/浏览器下载资产名修正（CheckinBuddy-Setup-1.0.exe）；反馈接口解析 10MB 请求体前先原子限流；引擎源码改 root:checkin 只读（防 root cron import 被篡改模块）；管理端发布 URL 域名白名单与公开页 href 校验；登录/卡密/反馈限流原子化；MiniMax 续期回写保留 valid_until 并失败告警/瞬时失败不消耗 RT；云免签回调先到竞态兼容；WorkBuddy 状态查询失败不打 claim、LobsterAI 保留新 RT、Qoder PAT 错误分类；客户端状态并发锁、登出清除匿名反馈令牌、重绑空账号标识拒绝；443 根路径安全头/8443 下载跳转/目录权限收紧等。
 - **核心能力**：10 家 AI 平台每日三固定窗口云端自动签到、剩余总额度 / 7 天内到期额度统一展示、微信推送（PushPlus）、问题反馈、卡密/名额/续期、商店（云免签）、管理端等。
 
 ---
