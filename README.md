@@ -11,7 +11,7 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - **GitHub 最新版：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/latest
 - **官网：** https://quietvalley.website/checkinbuddy/
 - **下载页（含 SHA256 与安装说明）：** https://quietvalley.website/checkinbuddy/downloads/
-- **购买使用期限 / 账号名额：** https://quietvalley.website/checkinbuddy/shop/
+- **购买使用期限 / 账号名额：** 打开 CheckinBuddy 客户端 → 「购买卡密」（网页版购买页已下线）
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
 
@@ -30,7 +30,7 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - **正式定版 1.0**：完整功能 + 全项目代码 Review 修复后的定版；生产数据库为全新 schema v1（2026-12-19 定版清库后仅保留现有两个账号资料与权益，历史签到/推送/审计/反馈/订单/卡密/公告等已清空）。
 - **2026-12-19 复核修复**：修复生产备份/看门狗因目录缺失静默停摆、Qoder 续期被有效期门拦截、下载页旧安装包死链、Trae 首次登录读不到新 Cookie 导致账号名丢失、Qoder PAT 更新未校验账号归属；并修复适配器错误分类/熔断/重试、管理端分页与健壮性、客户端启动与更新校验、商详文案与部署文档一致性等一批问题。
 - **全量复核第二轮修复（2026-12-19）**：客户端 GitHub 更新/浏览器下载资产名修正（CheckinBuddy-Setup-1.0.exe）；反馈接口解析 10MB 请求体前先原子限流；引擎源码改 root:checkin 只读（防 root cron import 被篡改模块）；管理端发布 URL 域名白名单与公开页 href 校验；登录/卡密/反馈限流原子化；MiniMax 续期回写保留 valid_until 并失败告警/瞬时失败不消耗 RT；云免签回调先到竞态兼容；WorkBuddy 状态查询失败不打 claim、LobsterAI 保留新 RT、Qoder PAT 错误分类；客户端状态并发锁、登出清除匿名反馈令牌、重绑空账号标识拒绝；443 根路径安全头/8443 下载跳转/目录权限收紧等。
-- **客户端内置商店与购买体验优化（2026-12-19 晚）**：客户端新增「购买卡密」页，直接在客户端内展示商品、弹窗选择微信/支付宝、扫码付款、自动显示卡密并一键去激活，不再跳转系统浏览器；新增「我的订单」列表，可查询当前登录账号在客户端内下单的订单与对应卡密（支持复制、去激活）；网页购买页点击商品后付款方式改为弹窗展示，扫码页与过期提示均增加「返回商品页」按钮，返回时停止轮询与倒计时。
+- **客户端内置商店与购买体验优化（2026-12-19 晚）**：客户端新增「购买卡密」页，直接在客户端内展示商品、弹窗选择微信/支付宝、扫码付款、自动显示卡密并一键去激活，不再跳转系统浏览器；新增「我的订单」列表，可查询当前登录账号在客户端内下单的订单与对应卡密（支持复制、去激活）；**网页版商品页/付款页已下线**（`/checkinbuddy/shop/` 返回 404），购买统一在客户端内完成。
 - **核心能力**：10 家 AI 平台每日三固定窗口云端自动签到、剩余总额度 / 7 天内到期额度统一展示、微信推送（PushPlus）、问题反馈、卡密/名额/续期、商店（云免签）、管理端等。
 
 ---
