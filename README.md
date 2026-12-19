@@ -15,9 +15,9 @@ CheckinBuddy 是一个 Windows 安装版桌面客户端，用**软件账号**统
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
 
-**1.0 安装包：** `CheckinBuddy-Setup-1.0.exe`（21,173,243 字节）
+**1.0 安装包：** `CheckinBuddy-Setup-1.0.exe`（21,167,372 字节）
 
-**SHA256：** `e135b8d1382fd10ea5e62b4ed9e1ff50782eace03fdad2afb25e8829fc85e00e`
+**SHA256：** `e401a192d63b86dbdf32314dc4b90354a51d2450ccd0edf3a261ee91ac316f27`
 
 下载后双击安装即可（安装时可自行选择目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级。
 
