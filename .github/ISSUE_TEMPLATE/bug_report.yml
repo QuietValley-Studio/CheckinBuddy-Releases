@@ -1,0 +1,54 @@
+name: Bug 反馈
+description: 报告客户端问题或异常现象（请勿包含账号密码、Cookie、Token 等敏感信息）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先确认已查看 README 的常见问题，并**不要**在 Issue 中粘贴任何登录凭据、Cookie、Token、订单号或手机号。
+  - type: dropdown
+    id: client
+    attributes:
+      label: 客户端
+      options:
+        - Windows 桌面客户端
+        - Android 客户端
+        - 官网/下载页
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 客户端版本
+      placeholder: 例如 1.1
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: 涉及的 AI 平台（如适用）
+      placeholder: 例如 豆包 / Trae / Qoder
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 发生了什么？你期望的结果是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开客户端
+        2. 点击……
+        3. 出现……
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 系统版本、错误码（请勿粘贴凭据/Token/个人信息）或截图。
