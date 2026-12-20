@@ -8,52 +8,83 @@ on:
 permissions:
   contents: write
 
+# 发布不可并发：同一 tag 的队列串行执行，避免重复创建/覆盖资产
+concurrency:
+  group: publish-release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # 固定到 actions/checkout v4 当前提交（2026-12-20），避免可移动 tag 被供应链替换
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Download and verify installer
+      - name: Download and verify installers
         run: |
           set -euo pipefail
           VERSION="${GITHUB_REF_NAME#v}"
-          curl -fsSL https://quietvalley.website/v1/version -o version.json
           python3 - "$VERSION" <<'PY'
-          import hashlib, json, os, sys, urllib.request
+          import hashlib, json, os, sys, urllib.parse, urllib.request
+
           want = sys.argv[1]
-          data = json.load(open("version.json"))["data"]
-          if data.get("latest") != want:
-              raise SystemExit(f"version mismatch: latest={data.get('latest')} tag={want}")
-          url = data["url"]
-          out = f"CheckinBuddy-Setup-{want}.exe"
-          print("downloading", url)
-          urllib.request.urlretrieve(url, out)
-          h = hashlib.sha256(open(out, "rb").read()).hexdigest()
-          if h.lower() != str(data.get("sha256", "")).lower():
-              raise SystemExit(f"sha256 mismatch: {h} != {data.get('sha256')}")
-          print("verified", out, h, os.path.getsize(out))
+          ALLOWED = {"quietvalley.website", "www.quietvalley.website"}
+          BASE = "https://quietvalley.website"
+
+          def get(url: str) -> bytes:
+              u = urllib.parse.urlsplit(url)
+              if u.scheme != "https" or (u.hostname or "").lower() not in ALLOWED:
+                  raise SystemExit(f"untrusted url: {url}")
+              with urllib.request.urlopen(url, timeout=120) as r:
+                  final = urllib.parse.urlsplit(r.geturl())
+                  if final.scheme != "https" or (final.hostname or "").lower() not in ALLOWED:
+                      raise SystemExit(f"untrusted redirect: {r.geturl()}")
+                  return r.read()
+
+          def verify_and_save(url: str, out: str, want_sha: str, max_bytes: int) -> None:
+              if os.path.basename(urllib.parse.urlsplit(url).path) != out:
+                  raise SystemExit(f"unexpected filename in url: {url} != {out}")
+              data = get(url)
+              if len(data) > max_bytes:
+                  raise SystemExit(f"file too large: {len(data)}")
+              h = hashlib.sha256(data).hexdigest()
+              if h.lower() != str(want_sha).lower():
+                  raise SystemExit(f"sha256 mismatch for {out}: {h} != {want_sha}")
+              open(out, "wb").write(data)
+              print("verified", out, len(data), h)
+
+          ver = json.loads(get(BASE + "/v1/version"))["data"]
+          if ver.get("latest") != want:
+              raise SystemExit(f"version mismatch: latest={ver.get('latest')} tag={want}")
+          setup = f"CheckinBuddy-Setup-{want}.exe"
+          verify_and_save(ver["url"], setup, ver["sha256"], 120 * 1024 * 1024)
+
+          andr = json.loads(get(BASE + "/checkinbuddy/downloads/android-version.json"))["data"]
+          if andr.get("latest") != want:
+              raise SystemExit(f"android version mismatch: latest={andr.get('latest')} tag={want}")
+          apk = f"CheckinBuddy-Android-{want}.apk"
+          verify_and_save(andr["url"], apk, andr["sha256"], 80 * 1024 * 1024)
           PY
 
-      - name: Create release
+      - name: Create immutable release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           VERSION="${GITHUB_REF_NAME#v}"
-          ASSET="CheckinBuddy-Setup-${VERSION}.exe"
+          SETUP="CheckinBuddy-Setup-${VERSION}.exe"
+          APK="CheckinBuddy-Android-${VERSION}.apk"
           NOTES="release-notes/${GITHUB_REF_NAME}.md"
           if [ ! -f "$NOTES" ]; then
-            printf 'CheckinBuddy %s\n\nSHA256: `%s`\n' "$VERSION" "$(sha256sum "$ASSET" | awk '{print $1}')" > release-notes.tmp
-            NOTES=release-notes.tmp
+            echo "missing release notes: $NOTES" >&2
+            exit 1
           fi
+          # 已存在的 Release 一律拒绝更新/覆盖资产：每个 tag 只允许发布一次，保证资产不可变
           if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
-              --title "CheckinBuddy ${GITHUB_REF_NAME}" --notes-file "$NOTES"
-            gh release upload "$GITHUB_REF_NAME" "$ASSET" --repo "$GITHUB_REPOSITORY" --clobber
-          else
-            gh release create "$GITHUB_REF_NAME" "$ASSET" \
-              --repo "$GITHUB_REPOSITORY" \
-              --title "CheckinBuddy ${GITHUB_REF_NAME}" \
-              --notes-file "$NOTES"
+            echo "release $GITHUB_REF_NAME already exists; refusing to overwrite" >&2
+            exit 1
           fi
+          gh release create "$GITHUB_REF_NAME" "$SETUP" "$APK" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "CheckinBuddy ${GITHUB_REF_NAME}" \
+            --notes-file "$NOTES"
