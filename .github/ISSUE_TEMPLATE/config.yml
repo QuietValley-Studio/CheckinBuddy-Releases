@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞私密报告
+    url: https://github.com/QuietValley-Studio/CheckinBuddy-Releases/security/advisories/new
+    about: 请勿在公开 Issue 披露漏洞细节，使用私密漏洞报告。
+  - name: 官网下载页
+    url: https://quietvalley.website/checkinbuddy/downloads/
+    about: 下载最新 Windows / Android 安装包并核对 SHA256。
