@@ -21,8 +21,8 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 ### Windows 安装包
 
 - 文件名：`CheckinBuddy-Setup-1.0.exe`
-- 大小：23,385,897 字节
-- SHA256：`a6f7b732a72f926e236ad1df07c288b7e2475d6522604324b5ae0e0d3b16fc38`
+- 大小：23,388,265 字节
+- SHA256：`10af39ed2dda8b17262c972eb931f7c754b6c25ff86286989b993d417c0ed1bd`
 
 下载后双击安装即可（安装时可自选目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级（从官网下载并经 SHA256 校验）。
 
@@ -30,7 +30,7 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 - 文件名：`CheckinBuddy-Android-1.0.apk`
 - 大小：3,571,264 字节
-- SHA256：`cc042fdbb86f048b9ffed6b59427feb4bbd5d116ba5bc57fa7c04cf05589ac1b`
+- SHA256：`4576fcc955c71b6b8ffec05c7c79e623f6de4c2124f1a3a5e8c1fa6b57e7a406`
 - GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0/CheckinBuddy-Android-1.0.apk
 
 支持 Android 7.0 及以上系统。下载后按系统提示允许安装来自此来源的应用即可安装；首次启动会自动检查新版本。
