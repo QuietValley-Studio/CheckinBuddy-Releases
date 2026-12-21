@@ -2,7 +2,7 @@
 
 CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用**软件账号**统一管理多个 AI 平台的多个 AI 账号：在客户端内置浏览器登录各平台网页版，登录状态加密上传云端，之后每天在云端自动签到，电脑关机也不影响，结果推送到微信。
 
-**当前版本：1.0 首发版**（Windows 10 / 11 x64 安装版；Android 7.0+）
+**当前版本：1.1**（Windows 10 / 11 x64 安装版；Android 7.0+）
 
 ---
 
@@ -10,8 +10,8 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 - **GitHub 最新版（Windows 安装包 + Android APK）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/latest
 - **官网（项目主页）：** https://quietvalley.website/checkinbuddy/
-- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0/CheckinBuddy-Android-1.0.apk
-- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0/CheckinBuddy-Setup-1.0.exe
+- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Android-1.1.apk
+- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Setup-1.1.exe
 - **购买使用期限 / 账号名额：** 打开 CheckinBuddy 客户端 →「卡密 / 记录」页 →「购买卡密」区域（网页版购买页已下线）
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
@@ -20,26 +20,33 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 ### Windows 安装包
 
-- 文件名：`CheckinBuddy-Setup-1.0.exe`
-- 大小：23,548,701 字节
-- SHA256：`7b3613790211ec12e36a0fc790aad06a148a0776b1384e67480b97e66f048d8f`
+- 文件名：`CheckinBuddy-Setup-1.1.exe`
+- 大小：23,558,059 字节
+- SHA256：`1b1750d3bc5dfbca002002521e6e46a05936ea390c5e299f0c1eaa4965b11822`
 
 下载后双击安装即可（安装时可自选目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级（从官网下载并经 SHA256 校验）。
 
 ### Android 安装包
 
-- 文件名：`CheckinBuddy-Android-1.0.apk`
-- 大小：3,579,456 字节
-- SHA256：`a1e398184c917bf9b692c8aa331fea700f925046a1854991fa435237705a36a5`
-- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0/CheckinBuddy-Android-1.0.apk
+- 文件名：`CheckinBuddy-Android-1.1.apk`
+- 大小：3,587,648 字节
+- SHA256：`9603581e50c18e94ba61fbafb8b50bc07f599872e53781e245b8a247d248e5b7`
+- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Android-1.1.apk
 
 支持 Android 7.0 及以上系统。下载后按系统提示允许安装来自此来源的应用即可安装；首次启动会自动检查新版本。
 
-> **版本说明**：当前发布版本为 **v1.0 首发版**（Windows 与 Android 双端版本号统一，Android versionCode 21）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
+> **版本说明**：当前发布版本为 **v1.1**（Windows 与 Android 双端版本号统一，Android versionCode 22）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
 
 ---
 
-## 1.0 首发版更新内容
+## 1.1 更新内容
+
+- **忘记用户名**：登录页新增「忘记用户名？」，凭注册邮箱获取 6 位验证码即可找回用户名并自动填入登录框；如同时忘记密码，可再用「忘记密码？」重置。
+- **验证码邮件优化**：验证码邮件新增 HTML 版（大号醒目验证码）并调整纯文本排版，修复部分邮箱显示成 8 位数字导致误读的问题。
+- **管理端优化**：用户列表/详情展示邮箱、试用发放与注册网段并支持按邮箱搜索；设置页可调整试用天数与防刷阈值；指纹查询与风控汇总补充试用/网段视角。
+- **其他**：若干细节与稳定性改进。
+
+## 1.0 首发版更新内容（历史）
 
 - **新用户 3 天试用**：符合条件的设备与网络首次注册可获赠 **3 天试用**（同一设备、同一网络限领一次，由服务端自动判定）；不符合条件时账号仍可正常注册，激活天数卡后即可自动签到。
 - **邮箱验证码注册与找回密码**：注册时填写邮箱并完成 6 位邮箱验证码验证；忘记密码可在登录页「忘记密码？」通过注册邮箱获取验证码自助重置（重置后所有已登录设备需重新登录）。
@@ -88,6 +95,9 @@ A：Trae 依赖本机 Trae CN 客户端的设备号，请确认本机已安装�
 **Q：更新时下载失败怎么办？**
 A：客户端会从官网返回的地址下载并经 SHA256 校验；GitHub Release 页面保持 GitHub 资产下载，两者与 `/v1/version` 的 SHA256 一致。若持续失败，请到官网下载页或 GitHub Releases 手动下载最新安装包覆盖安装。
 
+**Q：忘记用户名怎么办？**
+A：在客户端登录页点「忘记用户名？」，输入注册邮箱获取 6 位验证码即可找回用户名并自动填入登录框；如同时忘记密码，再用「忘记密码？」重置即可。
+
 **Q：忘记密码怎么办？**
 A：在客户端登录页点「忘记密码？」，输入注册邮箱获取 6 位验证码后设置新密码即可；重置成功后该账号所有已登录设备需要重新登录。
 
@@ -95,4 +105,4 @@ A：在客户端登录页点「忘记密码？」，输入注册邮箱获取 6 �
 A：新账号注册可获 3 天试用，同一设备与网络限领一次（由服务端自动判定）。不符合条件时账号仍可正常注册使用，购买并激活天数卡后即可自动签到。
 
 **Q：Android 版在哪里下载？**
-A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.0.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
+A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.1.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
