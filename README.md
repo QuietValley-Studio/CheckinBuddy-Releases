@@ -2,7 +2,7 @@
 
 CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用**软件账号**统一管理多个 AI 平台的多个 AI 账号：在客户端内置浏览器登录各平台网页版，登录状态加密上传云端，之后每天在云端自动签到，电脑关机也不影响，结果推送到微信。
 
-**当前版本：1.1**（Windows 10 / 11 x64 安装版；Android 7.0+）
+**当前版本：1.2**（Windows 10 / 11 x64 安装版；Android 7.0+）
 
 ---
 
@@ -10,8 +10,8 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 - **GitHub 最新版（Windows 安装包 + Android APK）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/latest
 - **官网（项目主页）：** https://quietvalley.website/checkinbuddy/
-- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Android-1.1.apk
-- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Setup-1.1.exe
+- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.2/CheckinBuddy-Android-1.2.apk
+- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.2/CheckinBuddy-Setup-1.2.exe
 - **购买使用期限 / 账号名额：** 打开 CheckinBuddy 客户端 → 「卡密 / 记录」页 → 「购买卡密」区域（网页版购买页已下线）
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
@@ -20,26 +20,35 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 ### Windows 安装包
 
-- 文件名：`CheckinBuddy-Setup-1.1.exe`
-- 大小：23,537,225 字节
-- SHA256：`5053e560383ae2aec0f35953c4bceb7f41320f1b2d5f5d43fadb0893dd30bc12`
+- 文件名：`CheckinBuddy-Setup-1.2.exe`
+- 大小：23,552,760 字节
+- SHA256：`4d5de955fa32d26f28789478869796deea5748e2befed8658290c450ff63217b`
 
 下载后双击安装即可（安装时可自选目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级（从官网下载并经 SHA256 校验）。
 
 ### Android 安装包
 
-- 文件名：`CheckinBuddy-Android-1.1.apk`
-- 大小：3,567,168 字节
-- SHA256：`45b2369e34d26e3557283b1b1b5d5b8207ba992d53f75a50995568201cd1b745`
-- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Android-1.1.apk
+- 文件名：`CheckinBuddy-Android-1.2.apk`
+- 大小：3,579,456 字节
+- SHA256：`5f066a7d27420506cf374bfd2a05b6a07996823a1a0cb6b6d270c60da802a09f`
+- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.2/CheckinBuddy-Android-1.2.apk
 
 支持 Android 7.0 及以上系统。下载后按系统提示允许安装来自此来源的应用即可安装；首次启动会自动检查新版本。
 
-> **版本说明**：当前发布版本为 **v1.1**（Windows 与 Android 双端版本号一致，Android versionCode 19）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
+> **版本说明**：当前发布版本为 **v1.2**（Windows 与 Android 双端版本号一致，Android versionCode 20）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
 
 ---
 
-## 1.1 更新内容
+## 1.2 更新内容
+
+- **新用户试用调整为 3 天**：符合条件的设备与网络首次注册可获赠 **3 天试用**（同一设备、同一网络限领一次，防刷规则不变）；不符合条件时账号仍可正常注册，激活天数卡后即可自动签到。
+- **双端使用说明整篇重写**：覆盖邮箱验证码注册与找回密码、试用与激活、10 家平台绑定要点、卡密购买 / 订单 / 金额说明、登录设备、微信推送（PushPlus 实名）、检查更新与下载、问题反馈与隐私声明；保留桌面端 10 张、手机端 10 张配图（可点击放大），并更新登录页、扫码付款页与公告页配图。
+- **全量文案与页面同步**：官网（简 / 繁 / 英）新增「邮箱注册与找回密码」「新用户 3 天试用」介绍与隐私说明；用户协议与隐私政策更新生效日期并同步 3 天试用条款；客户端登录 / 注册 / 协议弹窗与下载更新说明同步更新。
+- **其他**：若干细节与稳定性改进。
+
+> v1.1 首次发布时的试用天数为 7 天，自 v1.2 起新用户试用统一为 3 天。
+
+## 1.1 更新内容（历史）
 
 - **邮箱注册与找回密码**：注册需填写邮箱并完成邮箱验证码验证；忘记密码可在登录页「忘记密码？」通过注册邮箱获取验证码自助重置（重置后所有已登录设备需重新登录）。
 - **注册试用说明**：每个新账号可获赠一次 7 天试用；系统会综合设备与网络情况判断是否符合发放条件，不符合时账号仍可正常注册，激活卡密后即可使用。
@@ -101,4 +110,7 @@ A：客户端会从官网返回的地址下载并经 SHA256 校验；GitHub Rele
 A：在客户端登录页点「忘记密码？」，输入注册邮箱获取 6 位验证码后设置新密码即可；重置成功后该账号所有已登录设备需要重新登录。
 
 **Q：Android 版在哪里下载？**
-A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.1.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
+A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.2.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
+
+**Q：注册时没有赠送试用 / 提示已领取过试用？**
+A：新账号注册可获 3 天试用，同一设备与网络限领一次（由服务端自动判定）。不符合条件时账号仍可正常注册使用，购买并激活天数卡后即可自动签到。
