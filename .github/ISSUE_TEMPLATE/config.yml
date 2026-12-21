@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/QuietValley-Studio/CheckinBuddy-Releases/security/advisories/new
     about: 请勿在公开 Issue 披露漏洞细节，使用私密漏洞报告。
   - name: 官网下载页
-    url: https://quietvalley.website/checkinbuddy/downloads/
+    url: https://quietvalley.website/checkinbuddy/
     about: 下载最新 Windows / Android 安装包并核对 SHA256。
