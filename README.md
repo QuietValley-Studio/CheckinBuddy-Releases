@@ -2,7 +2,7 @@
 
 CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用**软件账号**统一管理多个 AI 平台的多个 AI 账号：在客户端内置浏览器登录各平台网页版，登录状态加密上传云端，之后每天在云端自动签到，电脑关机也不影响，结果推送到微信。
 
-**当前版本：1.0.1**（Windows 10 / 11 x64 安装版；Android 7.0+）
+**当前版本：1.0**（Windows 10 / 11 x64 安装版；Android 7.0+）
 
 ---
 
@@ -10,8 +10,8 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 - **GitHub 最新版（Windows 安装包 + Android APK）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/latest
 - **官网（项目主页）：** https://quietvalley.website/checkinbuddy/
-- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0.1/CheckinBuddy-Android-1.0.1.apk
-- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0.1/CheckinBuddy-Setup-1.0.1.exe
+- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0/CheckinBuddy-Android-1.0.apk
+- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0/CheckinBuddy-Setup-1.0.exe
 - **购买使用期限 / 账号名额：** 打开 CheckinBuddy 客户端 → 「卡密 / 续费」页 → 「购买卡密」区域（网页版购买页已下线）
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
@@ -20,30 +20,30 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 ### Windows 安装包
 
-- 文件名：`CheckinBuddy-Setup-1.0.1.exe`
-- 大小：23,388,235 字节
-- SHA256：`af5413da0ff5fcd7c8e7e2a21e0960b0451155d97c56095fd261240e127da642`
+- 文件名：`CheckinBuddy-Setup-1.0.exe`
+- 大小：23,385,897 字节
+- SHA256：`a6f7b732a72f926e236ad1df07c288b7e2475d6522604324b5ae0e0d3b16fc38`
 
 下载后双击安装即可（安装时可自选目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级（从官网下载并经 SHA256 校验）。
 
 ### Android 安装包
 
-- 文件名：`CheckinBuddy-Android-1.0.1.apk`
+- 文件名：`CheckinBuddy-Android-1.0.apk`
 - 大小：3,571,264 字节
-- SHA256：`af47059041d53fbc3bd80ceedf9424e30ace4bfabe14afcd403d22dd63abc6a5`
-- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0.1/CheckinBuddy-Android-1.0.1.apk
+- SHA256：`cc042fdbb86f048b9ffed6b59427feb4bbd5d116ba5bc57fa7c04cf05589ac1b`
+- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.0/CheckinBuddy-Android-1.0.apk
 
 支持 Android 7.0 及以上系统。下载后按系统提示允许安装来自此来源的应用即可安装；首次启动会自动检查新版本。
 
-> **版本说明**：当前发布版本为 **v1.0.1**（Windows 与 Android 双端版本号一致）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
+> **版本说明**：当前发布版本为 **v1.0**（Windows 与 Android 双端版本号一致，Android versionCode 18）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
 
 ---
 
-## 1.0.1 更新内容
+## 1.0 更新内容（下载渠道统一定版）
 
 - **下载渠道统一官网**：Windows 应用内更新、Android 应用内更新、官网落地页等所有应用下载入口统一走官网下载（`quietvalley.website`）；仅 GitHub 公开下载页保持 GitHub 资产下载。
 - **更新器与下载校验加固**：双端更新地址白名单与后台发布地址校验均收紧为仅允许官网域名，防止发布地址被改为第三方渠道；保留 SHA256 强制校验。
-- **版本同步**：Windows / Android 双端版本号统一升级至 `1.0.1`（Android versionCode 17）。
+- **版本定版**：Windows / Android 双端版本号统一为 `1.0`（Android versionCode 18，可覆盖此前 1.0 / 1.0.1 测试包）。
 
 ## 1.0 首发版更新内容
 
@@ -91,4 +91,4 @@ A：Trae 依赖本机 Trae CN 客户端的设备号，请确认本机已安装�
 A：客户端会从官网返回的地址下载并经 SHA256 校验；GitHub Release 页面保持 GitHub 资产下载，两者与 `/v1/version` 的 SHA256 一致。若持续失败，请到官网下载页或 GitHub Releases 手动下载最新安装包覆盖安装。
 
 **Q：Android 版在哪里下载？**
-A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.0.1.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
+A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.0.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
