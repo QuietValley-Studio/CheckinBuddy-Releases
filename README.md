@@ -2,7 +2,7 @@
 
 CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用**软件账号**统一管理多个 AI 平台的多个 AI 账号：在客户端内置浏览器登录各平台网页版，登录状态加密上传云端，之后每天在云端自动签到，电脑关机也不影响，结果推送到微信。
 
-**当前版本：1.1**（Windows 10 / 11 x64 安装版；Android 7.0+）
+**当前版本：1.4**（Windows 10 / 11 x64 安装版；Android 7.0+）
 
 ---
 
@@ -10,8 +10,8 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 - **GitHub 最新版（Windows 安装包 + Android APK）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/latest
 - **官网（项目主页）：** https://quietvalley.website/checkinbuddy/
-- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Android-1.1.apk
-- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Setup-1.1.exe
+- **Android 版 APK（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.4/CheckinBuddy-Android-1.4.apk
+- **Windows 安装包（GitHub Release 资产）：** https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.4/CheckinBuddy-Setup-1.4.exe
 - **购买使用期限 / 账号名额：** 打开 CheckinBuddy 客户端 →「卡密 / 记录」页 →「购买卡密」区域（网页版购买页已下线）
 - **用户协议：** https://quietvalley.website/checkinbuddy/agreement.html
 - **隐私政策：** https://quietvalley.website/checkinbuddy/privacy.html
@@ -20,28 +20,28 @@ CheckinBuddy 支持 **Windows 桌面客户端** 与 **Android 客户端**，用*
 
 ### Windows 安装包
 
-- 文件名：`CheckinBuddy-Setup-1.1.exe`
-- 大小：23,078,488 字节
-- SHA256：`f6123db312ca4a074c7c1db70eb608d72fe2ead0cddd8cff9b2fd02fe5d31944`
+- 文件名：`CheckinBuddy-Setup-1.4.exe`
+- 大小：22,934,456 字节
+- SHA256：`90770822b80d67125070e7938f1abffeea6adaa55cd0b90bc2f9c0be10a59fe8`
 
 下载后双击安装即可（安装时可自选目录，当前用户安装，无需管理员权限）。安装包未签名，如出现 SmartScreen 提示请选择「更多信息 → 仍要运行」。已安装用户可在客户端「检查更新」中自动升级（从官网下载并经 SHA256 校验）。
 
 ### Android 安装包
 
-- 文件名：`CheckinBuddy-Android-1.1.apk`
-- 大小：3,739,264 字节
-- SHA256：`90c93c8b7ac766f2706f50fff295e575f48e85616a6f0f73fe99ce18157e5b39`
-- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.1/CheckinBuddy-Android-1.1.apk
+- 文件名：`CheckinBuddy-Android-1.4.apk`
+- 大小：3,743,360 字节
+- SHA256：`a1abed9fc745b7626ebc1fdac3242f9f4b8f1446ebd7beb480b59fec6dc90398`
+- GitHub Release 下载地址：https://github.com/QuietValley-Studio/CheckinBuddy-Releases/releases/download/v1.4/CheckinBuddy-Android-1.4.apk
 
 支持 Android 7.0 及以上系统。下载后按系统提示允许安装来自此来源的应用即可安装；首次启动会自动检查新版本。
 
-> **版本说明**：当前发布版本为 **v1.1**（Windows 与 Android 双端版本号统一，Android versionCode 25）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
+> **版本说明**：当前发布版本为 **v1.4**（Windows 与 Android 双端版本号统一，Android versionCode 28）。GitHub Releases 与官网落地页提供同一版本的安装包与同一 SHA256；Releases 仅保留当前最新版本，**请勿下载任何非官方页面提供的旧安装包。**
 
 ---
 
 ## 1.1 更新内容
 
-- **支付通道开关**：管理端「设置」新增微信支付 / 支付宝支付开关。关闭某通道后，客户端购买弹窗对应按钮禁用并固定提示「微信支付正在维护中」/「支付宝支付正在维护中」；服务端同时直接拒绝该通道下单，不会创建订单或发起支付（已生成的待支付订单不受影响）。当前微信支付维护中，支付宝正常可用。
+- **支付通道开关**：管理端「设置」新增微信支付 / 支付宝支付开关。关闭某通道后，客户端购买弹窗对应按钮禁用并固定提示「微信支付正在维护中」/「支付宝支付正在维护中」；服务端同时直接拒绝该通道下单，不会创建订单或发起支付（已生成的待支付订单不受影响）。支付通道可在管理端分别开关（当前微信、支付宝均可用）。
 - **全新应用图标**：启用「深空霓虹」新图标，Windows 客户端 / 安装器 / 系统托盘、Android 各分辨率启动图标、官网与管理端页面图标全部同步更新。
 - **其他**：若干细节与稳定性改进。
 
@@ -109,4 +109,4 @@ A：在客户端登录页点「忘记密码？」，输入注册邮箱获取 6 �
 A：新账号注册可获 3 天试用，同一设备与网络限领一次（由服务端自动判定）。不符合条件时账号仍可正常注册使用，购买并激活天数卡后即可自动签到。
 
 **Q：Android 版在哪里下载？**
-A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.1.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
+A：GitHub Releases 与官网落地页 https://quietvalley.website/checkinbuddy/ 均提供 `CheckinBuddy-Android-1.4.apk`（Android 端应用内更新统一走官网）。Android 端支持除 Trae 外的 9 家平台，登录方式与桌面端一致。
